@@ -92,7 +92,9 @@ src/lib/ui/theme.ts
 
 Tailwind utilities for borders, shadows, and spacing are configured in:
 
-tailwind.config.ts
+`tailwind.config.js` and `src/app.css`
+
+The brutal utilities (`brutal-card`, `brutal-button`, `brutal-input`, `brutal-shadow-*`) are defined in `src/app.css` and can be used throughout the application.
 
 This allows the aesthetic to be **adjusted or softened** without rewriting components.
 
@@ -106,14 +108,31 @@ This allows the aesthetic to be **adjusted or softened** without rewriting compo
 pnpm install
 # or
 npm install
+```
 
-2) Run the dev server
+### 2) Run the dev server
 
+```bash
 pnpm dev
 # or
 npm run dev
+```
 
 Open http://localhost:5173
+
+### 3) Typecheck + Lint
+
+```bash
+pnpm check
+pnpm lint
+```
+
+### 4) Build
+
+```bash
+pnpm build
+pnpm preview
+```
 
 ⸻
 
@@ -156,7 +175,7 @@ src/lib/mock/my-module.ts
 
 	3.	Register it in the sidebar:
 
-src/lib/components/Sidebar.svelte
+src/lib/components/app-shell/nav-config.ts
 
 That’s it.
 
